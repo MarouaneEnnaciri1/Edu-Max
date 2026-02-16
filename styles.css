@@ -1,0 +1,517 @@
+/* styles.css */
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f9f9f9;
+}
+
+.container { 
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    background-color: #fff;
+    padding: 20px 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.navbar-brand {
+    font-weight: bold;
+    color: #2c3e50 !important;
+}
+.nav-link {
+    color: #2c3e50 !important;
+    transition: color 0.3s ease-in-out;
+}
+.nav-link:hover {
+    color: #18bc9c !important;
+}
+.btn-outline-success {
+    color: #18bc9c !important;
+    border-color: #18bc9c !important;
+}
+.btn-outline-success:hover {
+    background-color: #18bc9c !important;
+    border-color: #18bc9c !important;
+    color: #fff !important;
+}
+.language {
+    cursor: pointer;
+    margin-right: 15px;
+}
+.navbar {
+    padding: 10px 20px;
+}
+
+.get-started {
+    background-color: #000;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+   .hero {
+        display: flex;
+        align-items: center;
+        padding: 50px;
+        border-radius: 20px;
+        background-color: #33A478;
+        color: #fff;
+    }
+
+    .hero-content {
+        display: flex;
+        align-items: center;
+    }
+
+    .hero-text {
+        flex: 1;
+        max-width: 600px;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+        margin-bottom: 20px;
+    }
+
+    .hero-content p {
+        font-size: 18px;
+        margin-bottom: 20px;
+    }
+
+    .hero-buttons {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 20px;
+        height: 48px;
+    }
+
+    .hero-buttons a {
+        text-decoration: none;
+        color: #fff;
+        padding: 10px 20px;
+        border-radius: 5px;
+        display: flex;
+        align-items: center;
+        height: 48px;
+    }
+
+    .btn-app-store, .btn-google-play {
+        background-color: #000;
+        height: 48px;
+    }
+    .btn-app-store:hover{
+        text-decoration: none;
+        background-color: #666;
+        color: #fff;
+    }
+
+    .btn-app-store i, .btn-google-play i {
+        margin-right: 10px;
+    }
+
+    .btn-google-play {
+        background-color: #4285f4;
+    }
+    .btn-google-play:hover {
+        background-color: #0a244d; 
+        text-decoration: none;
+        color: #fff;
+    }
+
+    .btn-download {
+        background-color: #fff;
+        color: #000;
+    }
+
+    .trusted-companies {
+        margin-top: 20px;
+    }
+
+    .trusted-companies p {
+        color: #fff;
+        margin-bottom: 10px;
+    }
+
+    .companies-logos {
+        display: flex;
+        gap: 20px;
+    }
+
+    .hero-image img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 10%;
+    }
+
+
+.trusted-companies {
+    background-color: #f5f5f5;
+    padding: 20px 0;
+    text-align: center;
+}
+
+.trusted-companies p {
+    margin-bottom: 10px;
+}
+
+.companies-logos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.why-choose-us {
+    padding: 50px 0;
+    text-align: center;
+}
+
+.why-choose-us h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.feature {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    flex: 1;
+    min-width: 200px;
+    max-width: 300px;
+}
+
+.boost-skillset {
+    background-color: #001D47;
+    color: #fff;
+    padding: 50px 0;
+}
+
+.boost-content {
+    text-align: center;
+}
+
+.boost-content h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.boost-content p {
+    margin-bottom: 20px;
+}
+
+.categories {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.categories button {
+    background-color: #fff;
+    color: #000;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.boost-image img {
+    max-width: 100%;
+}
+
+.popular-courses {
+    padding: 50px 0;
+}
+
+.popular-courses h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.course-search {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.course-search input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.course-search button {
+    background-color: #000;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.courses {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.course {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    flex: 1;
+    min-width: 200px;
+    max-width: 300px;
+    text-align: center;
+}
+
+.enjoyable-learning {
+    background-color: #fff;
+    padding: 50px 0;
+    text-align: center;
+}
+
+.learning-content {
+    margin-bottom: 20px;
+}
+
+.learning-content h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.learning-content p {
+    font-size: 18px;
+    color: #666;
+}
+
+.learning-image img {
+    max-width: 100%;
+}
+
+.faq {
+    padding: 50px 0;
+}
+
+.faq h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.faq-item {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 10px;
+}
+
+.find-course {
+    background-color: #e8f9f2;
+    padding: 50px 0;
+    text-align: center;
+}
+.find-course a {
+    background-color: #e8f9f2;
+    padding: 5px;
+    text-decoration: none;
+    color: #33A478;
+    border-radius: 12px;
+}
+
+.find-course h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+header {
+
+    padding: 10px 0;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.logo i {
+    margin-left: 10px;
+}
+
+ul.menu {
+    display: flex;
+    list-style-type: none;
+}
+
+ul.menu li {
+    margin-right: 20px;
+}
+
+ul.menu li a {
+
+    color: #040404;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+.language {
+    margin-left: auto;
+}
+
+.language span {
+    margin-right: 10px;
+}
+
+.get-started {
+
+
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.mobile-toggle {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+    .mobile-toggle {
+        display: block;
+    }
+
+    ul.menu {
+        display: none;
+        flex-direction: column;
+        background-color: #ffffff;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        text-align: center;
+        z-index: 1000;
+        padding: 10px 0;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+
+    ul.menu.active {
+        display: flex;
+    }
+
+    ul.menu li {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+
+    .mobile-toggle.active i {
+        transform: rotate(90deg);
+    }
+
+    ul.menu li a {
+        margin-right: 35%;
+        margin-left: 35%;
+    }
+}
+
+/* Existing styles */
+
+#benefits {
+    margin-top: 5rem;
+}
+
+#benefits .custom-card {
+    border: 1px solid #ddd;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#benefits .card-title {
+    color: #05204F;
+    font-weight: bold;
+}
+
+#benefits .card-text {
+    color: #333;
+}
+
+.login-container {
+    max-width: 400px;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.login-container h2 {
+    margin-bottom: 20px;
+    color: #05204F;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #05204F;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #FA4659;
+}
+
